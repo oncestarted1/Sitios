@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Manrope", sans-serif;
+
+  --color-background: #fffcf7;
+  --color-on-surface: #383833;
+  --color-on-surface-variant: #65655e;
+  --color-primary: #5f53c9;
+  --color-primary-container: #897ef7;
+  --color-surface-container: #f6f3ed;
+  --color-surface-container-low: #fcf9f3;
+  --color-surface-container-lowest: #ffffff;
+  --color-outline-variant: #bbb9b2;
+  --color-secondary-container: #e1e0fb;
+  --color-on-secondary-container: #4f5066;
+}
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+  body {
+    @apply bg-background text-on-surface font-sans antialiased;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-xl border border-white/40;
+  }
+  
+  .bento-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 1.5rem;
+  }
+}
